@@ -1,5 +1,9 @@
 # Vanilla Toast
 
+[![CI](https://github.com/Github-Suriya/vanilla-toast-js/actions/workflows/ci.yml/badge.svg)](https://github.com/Github-Suriya/vanilla-toast-js/actions/workflows/ci.yml)
+[![npm version](https://img.shields.io/npm/v/vanilla-toast-js.svg)](https://www.npmjs.com/package/vanilla-toast-js)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+
 [![npm version](https://img.shields.io/npm/v/vanilla-toast-js.svg)](https://www.npmjs.com/package/vanilla-toast-js)
 [![npm downloads](https://img.shields.io/npm/dm/vanilla-toast-js.svg)](https://www.npmjs.com/package/vanilla-toast-js)
 
